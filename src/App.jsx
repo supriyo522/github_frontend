@@ -57,7 +57,7 @@ function App() {
         }}
       >
         <h1>GitHub User Finder</h1>
-        <p>Enter a GitHub username to fetch user details.</p>
+        <p>Search a GitHub username to see profile details.</p>
 
         <div style={{ margin: "20px 0" }}>
           <input
@@ -88,7 +88,7 @@ function App() {
             />
             <h2>{userData.name || userData.login}</h2>
             <p>
-              <strong>Username:</strong> {userData.login}
+              <strong>Username:</strong> @{userData.login}
             </p>
             <p>
               <strong>Bio:</strong> {userData.bio || "No bio available"}
